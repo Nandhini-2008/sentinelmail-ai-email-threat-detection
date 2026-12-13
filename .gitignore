@@ -1,0 +1,36 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node & Vite build artifacts
+node_modules/
+frontend/dist/
+dist/
+*.local
+
+# Local SQLite / database dumps / temporary files
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+query
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

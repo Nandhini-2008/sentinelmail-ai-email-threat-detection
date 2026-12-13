@@ -1,0 +1,60 @@
+{
+  "model_name": "TF-IDF (1-2 ngrams) + LogisticRegression",
+  "trained_at": "2026-12-13T18:32:39.757936+00:00",
+  "total_samples": 180,
+  "benign_samples": 90,
+  "malicious_samples": 90,
+  "train_split_size": 144,
+  "test_split_size": 36,
+  "held_out_accuracy": 1.0,
+  "held_out_precision": 1.0,
+  "held_out_recall": 1.0,
+  "held_out_f1": 1.0,
+  "held_out_roc_auc": 1.0,
+  "cv_5fold_f1_mean": 0.9935,
+  "cv_5fold_f1_std": 0.0129,
+  "confusion_matrix": {
+    "labels": [
+      "Benign",
+      "Phishing"
+    ],
+    "matrix": [
+      [
+        18,
+        0
+      ],
+      [
+        0,
+        18
+      ]
+    ]
+  },
+  "classification_report": {
+    "Benign": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 18.0
+    },
+    "Phishing": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 18.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 36.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 36.0
+    }
+  },
+  "scope_note": "Evaluated on a curated 180-sample starter corpus (80/20 stratified split + 5-fold CV). In production, this text classifier complements the deterministic header, URL, and attachment forensic engine."
+}
